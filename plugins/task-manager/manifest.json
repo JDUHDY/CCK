@@ -2,6 +2,7 @@
   "id": "task-manager",
   "name": "任务管理",
   "version": "1.0.0",
+  "integrity": "sha384-NkhWyuLtxrmXf4thLw3/nfkwWiaQmu7XpLAeES4CMlNlPUw2G57ewYn/bE+jz9BH",
   "description": "参考滴答清单设计的任务管理插件，支持个人任务和团队协作",
   "author": "CC开发团队",
   "entry": "main.js",
