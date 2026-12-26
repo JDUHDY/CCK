@@ -1,4 +1,5 @@
 {
+  "base_url": "https://raw.githubusercontent.com/JDUHDY/CCK/refs/heads/main/plugins/",
   "plugins": [
     {
       "id": "batch-file-sender",
